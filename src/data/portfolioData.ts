@@ -39,10 +39,10 @@ export const PROFILE_DATA = {
   introGreeting: 'Hi, my name is Prerna Pandey and I am a',
   locationTagline: 'based in Gwalior, India.',
   location: 'Gwalior, India',
-  email: 'prernapandey2004@gmail.com',
+  email: 'prernapandey110@gmail.com',
   github: 'https://github.com/prernapandey20',
   linkedin: 'https://www.linkedin.com/in/prerna-pandey-839983330/',
-  resumePdfUrl: '/assets/aistudio/PRERNA_PANDEY_RESUME_12f5b938.pdf',
+  resumePdfUrl: '/assets/aistudio/prer_resume_3abd5c4b.pdf',
   aboutMeSummary:
     'Electronics Engineering undergraduate with a strong foundation in Data Analytics, statistical modeling, and data visualization. Experienced in query optimization, complex SQL database manipulation, automated reporting, and building interactive dashboards to drive data-driven decision-making.',
   keyMetrics: [

@@ -515,7 +515,7 @@ ${CERTIFICATIONS_DATA.map((cert) => `- ${cert.title} (${cert.issuer})`).join('\n
             </div>
             <div className="text-xs font-mono-tabular text-zinc-600 space-y-0.5 md:text-right">
               <div>{PROFILE_DATA.email}</div>
-              <div>github.com/prernapandey2004 · linkedin.com/in/prerna-pandey</div>
+              <div>github.com/prernapandey20 · linkedin.com/in/prerna-pandey-839983330</div>
             </div>
           </div>
 

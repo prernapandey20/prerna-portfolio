@@ -42,14 +42,21 @@ export default function App() {
   const [isResumeModalOpen, setIsResumeModalOpen] = useState<boolean>(false);
   const [isContactModalOpen, setIsContactModalOpen] = useState<boolean>(false);
 
-  const handleDownloadResumePdf = () => {
-    const binaryString = window.atob(RESUME_PDF_BASE64);
-    const len = binaryString.length;
-    const bytes = new Uint8Array(len);
-    for (let i = 0; i < len; i++) {
-      bytes[i] = binaryString.charCodeAt(i);
+  const handleDownloadResumePdf = async () => {
+    let blob: Blob;
+    try {
+      const response = await fetch(PROFILE_DATA.resumePdfUrl);
+      if (!response.ok) throw new Error('Failed to fetch resume PDF');
+      blob = await response.blob();
+    } catch {
+      const binaryString = window.atob(RESUME_PDF_BASE64);
+      const len = binaryString.length;
+      const bytes = new Uint8Array(len);
+      for (let i = 0; i < len; i++) {
+        bytes[i] = binaryString.charCodeAt(i);
+      }
+      blob = new Blob([bytes], { type: 'application/pdf' });
     }
-    const blob = new Blob([bytes], { type: 'application/pdf' });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
